@@ -1,0 +1,22 @@
+{
+  "benchmarks": [
+    {
+      "name": "Nigeria musicians",
+      "country": "Q1033",
+      "topic": "musicians",
+      "task_type": "missing_birthdate"
+    },
+    {
+      "name": "Nigeria writers",
+      "country": "Q1033",
+      "topic": "writers",
+      "task_type": "missing_description"
+    },
+    {
+      "name": "Ghana footballers",
+      "country": "Q117",
+      "topic": "footballers",
+      "task_type": "missing_image"
+    }
+  ]
+}
